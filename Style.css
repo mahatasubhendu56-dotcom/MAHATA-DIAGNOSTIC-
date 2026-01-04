@@ -1,0 +1,168 @@
+:root {
+  --primary: #0d6efd;
+  --dark: #03045e;
+  --light: #f8fafc;
+  --card: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--light);
+  color: #333;
+}
+
+/* HEADER */
+.top-header {
+  background: linear-gradient(135deg, #0d6efd, #023e8a);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.top-header h1 {
+  font-size: 42px;
+  letter-spacing: 1px;
+}
+
+.top-header p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* NAVBAR */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: var(--dark);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  z-index: 100;
+}
+
+.navbar a {
+  color: white;
+  padding: 14px 18px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.navbar a:hover {
+  background: var(--primary);
+}
+
+/* HERO */
+.hero {
+  max-width: 1100px;
+  margin: -40px auto 40px;
+  background: white;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* SECTION */
+section {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 40px;
+  background: var(--card);
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+h2 {
+  color: var(--dark);
+  margin-bottom: 20px;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  text-align: center;
+  font-weight: 600;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+table th {
+  background: var(--primary);
+  color: white;
+  padding: 14px;
+}
+
+table td {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+/* FORMS */
+.form-section input,
+.form-section select,
+.form-section button {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.form-section button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.form-section button:hover {
+  background: #023e8a;
+}
+
+/* WHATSAPP */
+.whatsapp {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  background: #25d366;
+  color: white;
+  font-size: 28px;
+  padding: 18px;
+  border-radius: 50%;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 18px;
+  margin-top: 60px;
+}
